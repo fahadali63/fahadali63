@@ -87,10 +87,6 @@ class FahadAli:
 
 <h2><img src="https://api.iconify.design/lucide/activity.svg?color=%23f2b92b" height="22" /> Contribution graph</h2>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fahadali63&bg_color=0b0b0c&color=cfc9bc&line=f2b92b&point=c8102e&area=true&area_color=f2b92b&hide_border=true" alt="Contribution graph" width="100%" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahadali63/fahadali63/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fahadali63/fahadali63/output/github-snake.svg" />
